@@ -1,0 +1,14 @@
+[
+  {
+    "postId": "1762321651793-1128",
+    "content": "My first post!",
+    "author": "Niriksha",
+    "tags": [
+      "hello",
+      "kalvium"
+    ],
+    "createdAt": 1762321651793,
+    "likes": 0,
+    "status": "published"
+  }
+]
